@@ -1,16 +1,39 @@
-## Hi there 👋
+# Vladimir Valitov
 
-<!--
-**Vladimir-Valitov/Vladimir-Valitov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Full-Stack Developer
 
-Here are some ideas to get you started:
+I'm a developer in training focused on building practical web projects and developing strong software engineering fundamentals.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About Me
+
+- Currently learning web development.
+- Building practical projects to strengthen my programming skills.
+- Interested in creating clean, responsive and user-friendly applications.
+- Focused on continuous learning and writing maintainable code.
+
+### Tech Stack
+
+**Currently learning:**
+- HTML5
+- CSS3
+- JavaScript
+
+**Tools:**
+- Git
+- GitHub
+- Visual Studio Code
+
+### Current Focus
+
+- Strengthening JavaScript fundamentals.
+- Improving HTML and CSS skills.
+- Learning modern frontend development.
+- Building projects with clean code and thoughtful structure.
+
+### Projects
+
+More projects coming soon.
+
+---
+
+*Always learning. Always building.*
