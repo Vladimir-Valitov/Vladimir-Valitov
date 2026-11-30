@@ -1,40 +1,57 @@
 # Vladimir Valitov
 
-### Aspiring Full-Stack Developer
+**Full-Stack Developer in Training**
 
-I'm a developer in training focused on building practical web projects and developing strong software engineering fundamentals.
+I'm an aspiring full-stack developer focused on building practical web applications, strengthening my programming fundamentals, and learning modern software development practices.
 
-### About Me
+My goal is to grow into a professional Full-Stack Developer capable of designing, building, and maintaining high-quality web applications.
 
-- Currently learning web development.
-- Building practical projects to strengthen my programming skills.
-- Interested in creating clean, responsive and user-friendly applications.
-- Focused on continuous learning and writing maintainable code.
+## About Me
 
-### Tech Stack
+- Currently studying frontend development with HTML, CSS, and JavaScript.
+- Building hands-on projects to apply what I learn.
+- Practicing Git, GitHub, and version control workflows.
+- Interested in responsive design, clean code, and maintainable architecture.
+- Working toward full-stack development, including backend technologies.
 
-**Currently learning:**
-- HTML5
-- CSS3
-- JavaScript
+## Tech Stack
 
-**Tools:**
-- Git
-- GitHub
-- Visual Studio Code
+**Frontend — Currently Learning**
 
-### Current Focus
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-- Strengthening JavaScript fundamentals.
-- Improving HTML and CSS skills.
-- Learning modern frontend development.
-- Building projects with clean code and thoughtful structure.
- - Practicing Git workflows and GitHub collaboration.
+**Development Tools**
 
-### Projects
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
-More projects coming soon.
+## Featured Projects
+
+### Furni-Home — Furniture E-Commerce Website
+
+*In development*
+
+A furniture e-commerce website project focused on responsive layouts, reusable interface components, and interactive functionality using HTML, CSS, and JavaScript.
+
+The project is part of my practical learning journey and will be published as development progresses.
+
+## Current Focus
+
+- Improving JavaScript fundamentals and DOM manipulation.
+- Developing responsive and accessible web interfaces.
+- Learning Git branching and collaboration workflows.
+- Building and documenting real-world projects.
+- Preparing for more advanced frontend and backend development.
+
+## Development Philosophy
+
+I believe strong development skills come from consistent practice, understanding fundamentals, and paying attention to details.
+
+My focus is not just on making things work, but on understanding how and why they work.
 
 ---
 
-*Always learning. Always building.*
+*Learning by building. Improving with every project.*
