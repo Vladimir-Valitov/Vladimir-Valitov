@@ -46,6 +46,17 @@ The project is part of my practical learning journey and will be published as de
 - Building and documenting real-world projects.
 - Preparing for more advanced frontend and backend development.
 
+## Development Workflow
+
+I use Git and GitHub to manage project history and track changes.
+
+My current workflow includes:
+
+- Working with feature branches.
+- Writing descriptive commit messages.
+- Reviewing changes before committing.
+- Practicing pull requests and code reviews.
+
 ## Development Philosophy
 
 I believe strong development skills come from consistent practice, understanding fundamentals, and paying attention to details.
