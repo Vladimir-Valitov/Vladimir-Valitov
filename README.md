@@ -29,6 +29,7 @@ I'm a developer in training focused on building practical web projects and devel
 - Improving HTML and CSS skills.
 - Learning modern frontend development.
 - Building projects with clean code and thoughtful structure.
+ - Practicing Git workflows and GitHub collaboration.
 
 ### Projects
 
